@@ -1,7 +1,5 @@
 # ledger-next
 
-_Built with AI assistance._
-
 A small shared-expense ledger. Make a group, add who paid for what, see who owes
 whom, and settle up with as few payments as the greedy rule can find. Every amount
 is an integer number of cents from the form field to the database column.
